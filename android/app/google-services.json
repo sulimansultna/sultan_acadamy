@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "912461515142",
+    "project_id": "acadamy-38400",
+    "storage_bucket": "acadamy-38400.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912461515142:android:1324b93f8fbfb4f7420407",
+        "android_client_info": {
+          "package_name": "com.example.course_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPd46GChNHPVKNrCn5NgLb_gPj-iVtUu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
